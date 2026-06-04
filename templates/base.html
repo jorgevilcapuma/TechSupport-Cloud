@@ -1,0 +1,100 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>{% block title %}TECHSUPPORT CLOUD{% endblock %}</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/output.css') }}">
+    <script src="https://cdn.tailwindcss.com"></script> <!-- Para prototipado rápido, considera compilar tu CSS -->
+</head>
+<body class="bg-gray-100 text-gray-800">
+
+    <!-- Header y Navbar -->
+    <header class="bg-white shadow-md sticky top-0 z-50">
+        <nav class="container mx-auto px-6 py-4 flex justify-between items-center">
+            <a href="{{ url_for('inicio') }}" class="text-2xl font-bold text-blue-600">TECHSUPPORT CLOUD</a>
+            
+            <!-- Menú de Escritorio -->
+            <div class="hidden md:flex items-center space-x-6">
+                <a href="{{ url_for('inicio') }}" class="text-gray-600 hover:text-blue-600 transition-colors">Inicio</a>
+                <a href="{{ url_for('nosotros') }}" class="text-gray-600 hover:text-blue-600 transition-colors">Nosotros</a>
+                <a href="{{ url_for('servicios') }}" class="text-gray-600 hover:text-blue-600 transition-colors">Servicios</a>
+                <a href="{{ url_for('contacto') }}" class="bg-blue-600 text-white px-4 py-2 rounded-md hover:bg-blue-700 transition-all">Contacto</a>
+            </div>
+
+            <!-- Botón de Menú Móvil -->
+            <div class="md:hidden">
+                <button id="menu-btn" class="text-gray-600 hover:text-blue-600 focus:outline-none">
+                    <svg id="menu-open-icon" class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M4 6h16M4 12h16m-7 6h7"></path></svg>
+                    <svg id="menu-close-icon" class="w-6 h-6 hidden" fill="none" stroke="currentColor" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M6 18L18 6M6 6l12 12"></path></svg>
+                </button>
+            </div>
+        </nav>
+
+        <!-- Menú Móvil (Dropdown) -->
+        <div id="mobile-menu" class="hidden md:hidden bg-white border-t border-gray-200">
+            <ul class="flex flex-col items-center space-y-4 py-6">
+                <li><a href="{{ url_for('inicio') }}" class="text-gray-600 hover:text-blue-600">Inicio</a></li>
+                <li><a href="{{ url_for('nosotros') }}" class="text-gray-600 hover:text-blue-600">Nosotros</a></li>
+                <li><a href="{{ url_for('servicios') }}" class="text-gray-600 hover:text-blue-600">Servicios</a></li>
+                <li><a href="{{ url_for('contacto') }}" class="w-full text-center bg-blue-600 text-white px-6 py-2 rounded-md hover:bg-blue-700">Contacto</a></li>
+            </ul>
+        </div>
+    </header>
+
+    <!-- Contenido Principal de la Página -->
+    <main>
+        {% block content %}{% endblock %}
+    </main>
+
+    <!-- Footer -->
+    <footer class="bg-gray-800 text-white">
+        <div class="container mx-auto px-6 py-10">
+            <div class="grid grid-cols-1 md:grid-cols-3 gap-8">
+                <div>
+                    <h3 class="font-bold text-lg mb-2">TECHSUPPORT CLOUD</h3>
+                    <p class="text-gray-400">Tu socio confiable en soporte técnico y soluciones informáticas.</p>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-2">Enlaces Rápidos</h3>
+                    <ul>
+                        <li><a href="{{ url_for('inicio') }}" class="text-gray-400 hover:text-white">Inicio</a></li>
+                        <li><a href="{{ url_for('nosotros') }}" class="text-gray-400 hover:text-white">Nosotros</a></li>
+                        <li><a href="{{ url_for('servicios') }}" class="text-gray-400 hover:text-white">Servicios</a></li>
+                        <li><a href="{{ url_for('contacto') }}" class="text-gray-400 hover:text-white">Contacto</a></li>
+                    </ul>
+                </div>
+                <div>
+                    <h3 class="font-bold text-lg mb-2">Contacto</h3>
+                    <p class="text-gray-400">Email: soporte@techsupport.cloud</p>
+                    <p class="text-gray-400">Teléfono: (555) 123-4567</p>
+                </div>
+            </div>
+            <div class="mt-8 border-t border-gray-700 pt-6 text-center">
+                <p class="text-gray-500">&copy; <span id="year"></span> TECHSUPPORT CLOUD. Todos los derechos reservados.</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Scripts -->
+    <script src="{{ url_for('static', filename='js/scroll.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/contador.js') }}"></script>
+    <script src="{{ url_for('static', filename='js/chatbot.js') }}"></script>
+    <script>
+        document.getElementById('year').textContent = new Date().getFullYear();
+
+        // Lógica para el menú móvil
+        const menuBtn = document.getElementById('menu-btn');
+        const mobileMenu = document.getElementById('mobile-menu');
+        const openIcon = document.getElementById('menu-open-icon');
+        const closeIcon = document.getElementById('menu-close-icon');
+
+        menuBtn.addEventListener('click', () => {
+            mobileMenu.classList.toggle('hidden');
+            openIcon.classList.toggle('hidden');
+            closeIcon.classList.toggle('hidden');
+        });
+    </script>
+
+</body>
+</html>

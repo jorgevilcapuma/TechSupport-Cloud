@@ -1,0 +1,13 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer utilities {
+    .card-scroll {
+        @apply transition-all duration-700 ease-out;
+        @apply opacity-0 transform translate-y-10;
+    }
+    .card-scroll.visible {
+        @apply opacity-100 transform translate-y-0;
+    }
+}

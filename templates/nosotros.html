@@ -1,0 +1,172 @@
+{% extends "base.html" %}
+
+{% block title %}Nosotros - TechSupport Cloud{% endblock %}
+
+{% block content %}
+<!-- Cargamos Tailwind CSS y la configuración de colores corporativos -->
+<script src="https://cdn.tailwindcss.com"></script>
+
+</script>
+
+<div class="bg-[#f8fafc] font-sans text-gray-800 antialiased">
+
+    <!-- BREADCRUMB & HERO HEADER -->
+    <section class="max-w-7xl mx-auto px-6 pt-12 pb-16">
+        <!-- Breadcrumb -->
+        <nav class="text-xs text-gray-400 mb-6 flex items-center gap-2">
+            
+            <span class="text-gray-300">›</span>
+            <span class="text-brandBlue font-medium">Nosotros</span>
+        </nav>
+
+        <!-- Main Title -->
+        <div class="max-w-3xl">
+            <h1 class="text-3xl md:text-5xl font-extrabold text-slate-900 tracking-tight leading-tight mb-6">
+                Liderando la evolución del <span class="text-brandBlue">soporte <br class="hidden md:inline">en la nube</span> con precisión técnica.
+            </h1>
+            <p class="text-gray-500 text-sm md:text-base max-w-2xl leading-relaxed">
+                En TechSupport Cloud, fusionamos la experiencia técnica con la agilidad de la infraestructura moderna para garantizar que su negocio nunca se detenga.
+            </p>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: MISIÓN & VALORES ASIMÉTRICOS -->
+    <section class="max-w-7xl mx-auto px-6 pb-16">
+        <div class="grid grid-cols-1 lg:grid-cols-3 gap-8 items-stretch">
+            
+            <!-- Bloque Izquierdo: Misión Grande -->
+            <div class="lg:col-span-2 bg-white rounded-2xl p-8 border border-gray-100 shadow-sm flex flex-col justify-between">
+                <div>
+                    <!-- Icono Misión (Cohete) -->
+                    <div class="w-12 h-12 bg-blue-50 text-brandBlue rounded-xl flex items-center justify-center mb-6">
+                        <svg class="w-6 h-6" fill="none" stroke="currentColor" stroke-width="2" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.63 8.31m5.96 6.06a14.98 14.98 0 01-12.12 6.16A14.98 14.98 0 018.31 9.63m6.06 6.06l-3.43-3.43m0 0l-5.71-5.71m5.71 5.71l4.47-4.47M3 3l.001.001"/></svg>
+                    </div>
+                    <h3 class="text-2xl font-bold text-slate-800 mb-4">Misión</h3>
+                    <p class="text-gray-500 text-sm md:text-base leading-relaxed">
+                        Democratizar el acceso a soporte técnico de clase mundial mediante soluciones nativas en la nube, permitiendo que empresas de cualquier escala operen con la seguridad y eficiencia de una corporación global. Nuestra meta es eliminar la fricción tecnológica del crecimiento empresarial.
+                    </p>
+                </div>
+            </div>
+
+            <!-- Bloques Derechos: Valores Cortos (Fiabilidad e Innovación) -->
+            <div class="flex flex-col gap-6 justify-between">
+                <!-- Valor 1: Fiabilidad Radical -->
+                <div class="bg-[#edf3fc] rounded-2xl p-6 border border-blue-100 flex items-start gap-4 flex-1">
+                    <div class="text-brandBlue mt-1">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9 12.75L11.25 15 15 9.75M21 12c0 1.268-.63 2.39-1.593 3.068a3.745 3.745 0 01-1.043 3.296 3.745 3.745 0 01-3.296 1.043A3.745 3.745 0 0110 21a3.745 3.745 0 01-3.296-1.043 3.745 3.745 0 01-1.043-3.296A3.745 3.745 0 013 12c0-1.268.63-2.39 1.593-3.068a3.745 3.745 0 011.043-3.296 3.745 3.745 0 013.296-1.043A3.745 3.745 0 0114 3c1.268 0 2.39.63 3.068 1.593a3.746 3.746 0 013.296 1.043 3.746 3.746 0 011.043 3.296A3.745 3.745 0 0121 12Z"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-sm mb-1">Fiabilidad Radical</h4>
+                        <p class="text-xs text-gray-500">99.9% uptime garantizado.</p>
+                    </div>
+                </div>
+
+                <!-- Valor 2: Innovación Fluida -->
+                <div class="bg-[#e4ecfa] rounded-2xl p-6 border border-blue-100 flex items-start gap-4 flex-1">
+                    <div class="text-brandBlue mt-1">
+                        <svg class="w-5 h-5" fill="none" stroke="currentColor" stroke-width="2.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M9.813 15.904L9 21l-.813-5.096L3 15l5.096-.813L9 9l.813 5.096L15 15l-5.187.904zM18 7l-.406 2.594L15 10l2.594.406L18 13l.406-2.594L21 10l-2.594-.406L18 7z"/></svg>
+                    </div>
+                    <div>
+                        <h4 class="font-bold text-slate-800 text-sm mb-1">Innovación Fluida</h4>
+                        <p class="text-xs text-gray-500">Adaptación constante al cambio.</p>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- SECCIÓN: VISIÓN (BANNER OSCURO) -->
+    <section class="max-w-7xl mx-auto px-6 pb-20">
+        <div class="bg-[#192b47] rounded-2xl p-8 md:p-12 text-white flex flex-col md:flex-row justify-between items-center gap-8 relative overflow-hidden shadow-xl">
+            <!-- Contenido Texto -->
+            <div class="max-w-2xl relative z-10">
+                <h3 class="text-2xl font-bold mb-4">Visión 2030</h3>
+                <p class="text-sm md:text-base text-slate-300 leading-relaxed">
+                    Convertirnos en el estándar global de orquestación de servicios IT, donde la inteligencia artificial y el talento humano colaboren para predecir y resolver incidentes antes de que impacten al usuario final. Imaginamos un mundo donde la tecnología sea invisible y perfecta.
+                </p>
+            </div>
+            <!-- Iconografía del Ojo de Vigilancia Tecnológica (Derecha) -->
+            <div class="relative flex items-center justify-center w-28 h-28 border border-slate-500/30 rounded-full flex-shrink-0">
+                <svg class="w-12 h-12 text-blue-400 opacity-80" fill="none" stroke="currentColor" stroke-width="1.5" viewBox="0 0 24 24"><path stroke-linecap="round" stroke-linejoin="round" d="M2.036 12.322a1.012 1.012 0 010-.639C3.423 7.51 7.36 4.5 12 4.5c4.638 0 8.573 3.007 9.963 7.178.07.207.07.431 0 .639C20.577 16.49 16.64 19.5 12 19.5c-4.638 0-8.573-3.007-9.963-7.178z"/><path stroke-linecap="round" stroke-linejoin="round" d="M15 12a3 3 0 11-6 0 3 3 0 016 0z"/></svg>
+            </div>
+        </div>
+    </section>
+
+    <!-- SECCIÓN: EQUIPO (ARQUITECTOS DE SOLUCIONES) -->
+    <section class="max-w-7xl mx-auto px-6 pb-24 text-center">
+        <span class="text-xs font-bold uppercase tracking-widest text-brandBlue block mb-3">NUESTROS EXPERTOS</span>
+        <h2 class="text-3xl font-bold text-slate-900 mb-3">Arquitectos de Soluciones</h2>
+        <p class="text-gray-500 text-sm max-w-xl mx-auto mb-16">
+            Conozca al equipo multidisciplinario que mantiene sus sistemas operando a máximo rendimiento.
+        </p>
+
+        <!-- Grilla de Miembros del Equipo -->
+        <div class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-6 text-left">
+            
+            <!-- Miembro 1 -->
+            <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col justify-between">
+                <div>
+                    <img class="w-full h-64 object-cover grayscale contrast-125" src="https://images.unsplash.com/photo-1560250097-0b93528c311a?auto=format&fit=crop&w=400&q=80" alt="Carlos Mendoza">
+                    <div class="p-5">
+                        <h4 class="font-bold text-slate-800 text-base">Carlos Mendoza</h4>
+                        <p class="text-xs text-brandBlue font-medium mt-1">Cloud Architect</p>
+                    </div>
+                </div>
+                <!-- Tags/Certificaciones -->
+                <div class="px-5 pb-5 flex gap-2">
+                    <span class="bg-slate-50 text-slate-500 border border-slate-100 text-[10px] font-bold px-2 py-0.5 rounded uppercase">AWS</span>
+                    <span class="bg-slate-50 text-slate-500 border border-slate-100 text-[10px] font-bold px-2 py-0.5 rounded uppercase">Azure</span>
+                </div>
+            </div>
+
+            <!-- Miembro 2 -->
+            <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col justify-between">
+                <div>
+                    <img class="w-full h-64 object-cover grayscale contrast-125" src="https://images.unsplash.com/photo-1573496359142-b8d87734a5a2?auto=format&fit=crop&w=400&q=80" alt="Elena Rivas">
+                    <div class="p-5">
+                        <h4 class="font-bold text-slate-800 text-base">Elena Rivas</h4>
+                        <p class="text-xs text-brandBlue font-medium mt-1">Cybersecurity Specialist</p>
+                    </div>
+                </div>
+                <div class="px-5 pb-5 flex gap-2">
+                    <span class="bg-slate-50 text-slate-500 border border-slate-100 text-[10px] font-bold px-2 py-0.5 rounded uppercase">CISSP</span>
+                    <span class="bg-slate-50 text-slate-500 border border-slate-100 text-[10px] font-bold px-2 py-0.5 rounded uppercase">SEC+</span>
+                </div>
+            </div>
+
+            <!-- Miembro 3 -->
+            <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col justify-between">
+                <div>
+                    <img class="w-full h-64 object-cover grayscale contrast-125" src="https://images.unsplash.com/photo-1519085360753-af0119f7cbe7?auto=format&fit=crop&w=400&q=80" alt="Marcos Valero">
+                    <div class="p-5">
+                        <h4 class="font-bold text-slate-800 text-base">Marcos Valero</h4>
+                        <p class="text-xs text-brandBlue font-medium mt-1">Remote Ops Lead</p>
+                    </div>
+                </div>
+                <div class="px-5 pb-5 flex gap-2">
+                    <span class="bg-slate-50 text-slate-500 border border-slate-100 text-[10px] font-bold px-2 py-0.5 rounded uppercase">ITIL v4</span>
+                    <span class="bg-slate-50 text-slate-500 border border-slate-100 text-[10px] font-bold px-2 py-0.5 rounded uppercase">DevOps</span>
+                </div>
+            </div>
+
+            <!-- Miembro 4 -->
+            <div class="bg-white rounded-2xl overflow-hidden border border-gray-100 shadow-sm flex flex-col justify-between">
+                <div>
+                    <img class="w-full h-64 object-cover grayscale contrast-125" src="https://images.unsplash.com/photo-1580489944761-15a19d654956?auto=format&fit=crop&w=400&q=80" alt="Sofía Ortiz">
+                    <div class="p-5">
+                        <h4 class="font-bold text-slate-800 text-base">Sofía Ortiz</h4>
+                        <p class="text-xs text-brandBlue font-medium mt-1">Hybrid Systems Engineer</p>
+                    </div>
+                </div>
+                <div class="px-5 pb-5 flex gap-2">
+                    <span class="bg-slate-50 text-slate-500 border border-slate-100 text-[10px] font-bold px-2 py-0.5 rounded uppercase">CCNA</span>
+                    <span class="bg-slate-50 text-slate-500 border border-slate-100 text-[10px] font-bold px-2 py-0.5 rounded uppercase">VMware</span>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+</div>
+{% endblock %}
